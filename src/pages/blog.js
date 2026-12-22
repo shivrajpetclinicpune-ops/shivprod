@@ -66,10 +66,11 @@ function coverFor(slug, title, img, cat) {
     const topic = TOPIC.find(([k, re]) => pools[k] && re.test(title));
     return pick(topic ? pools[topic[0]] : pools.any, slug);
   }
-  if (cat === 'exotic') return null; // an exotic post with no clear species: keep its stock image rather than guess
   const neutral = NEUTRAL.find(([re]) => re.test(title));
   if (neutral) return pick(neutral[1], slug);
-  return /^https:\/\//.test(img || '') ? null : 'clinic-signboard';
+  if (cat === 'exotic') return null; // an exotic post with no clear species: keep its stock image rather than guess
+  // General "pet" posts (no single species): an animal-free clinic photo instead of stock.
+  return pick(['clinic-storefront', 'clinic-signboard', 'dr-shivaji-desk', 'pharmacy-shelves', 'dr-shivaji-notes', 'lab-analysers'], slug);
 }
 
 const fixLinks = (html) => html
@@ -181,7 +182,7 @@ function postPage(p, all) {
     <h1 class="display display--post">${esc(p.title)}</h1>
     <div class="post__intro">
       <p class="post__summary">${esc(p.summary)}</p>
-      <p class="post__meta"><span class="post__by">${picture('dr-pritesh-microscope', { sizes: '44px', alt: '', pos: '62% 22%' })}</span><span>By <a href="/about#pritesh">Dr. Pritesh Vidhate</a><br><time datetime="${p.dateISO}">${date}</time> · ${p.read} min read${updated}</span></p>
+      <p class="post__meta"><span class="post__by">${picture('dr-pritesh-microscope', { sizes: '44px', alt: '', pos: '62% 22%' })}</span><span>By <a href="/about#pritesh">Dr. Pritesh Vidhate</a>, B.V.Sc. &amp; A.H., M.V.Sc.<br><time datetime="${p.dateISO}">${date}</time> · ${p.read} min read${updated}</span></p>
     </div>
   </header>
   <figure class="post__cover">${postCover(p, { sizes: '100vw', eager: true, alt: p.photo ? undefined : '' })}<figcaption class="wrap">${p.photo ? `${esc(photo(p.photo).alt)}. Photographed at Shivraj Pet Clinic &amp; Lab.` : 'Illustrative stock photo, not a clinic patient.'}</figcaption></figure>

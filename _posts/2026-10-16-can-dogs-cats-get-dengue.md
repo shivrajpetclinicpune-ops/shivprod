@@ -1,15 +1,31 @@
 ---
-title: "Can Dogs and Cats Get Dengue?"
+title: "Can Dogs Get Dengue Fever? What a Pune Vet Sees Every Monsoon"
 date: "2026-10-16"
-updated: "2026-10-17"
+updated: "2026-12-22"
 cat: "health"
 read: 3
-img: "https://images.pexels.com/photos/4684645/pexels-photo-4684645.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop"
-summary: "No. Dengue is a human disease, and pets don't catch it or spread it. But the same monsoon brings tick fever, leptospirosis and heartworm, which can look like 'dengue' in a dog. How to tell, and how to protect your pet."
+img: "/images/p/dog-exam-shivraj-pet-clinic-900.jpg"
+summary: "No, dogs and cats do not get dengue, and they cannot give it to you. But a dog with fever and low platelets in the monsoon usually has tick fever, which looks just like dengue and needs different treatment. Signs, tests and prevention, from our clinic in Pimple Nilakh, Pune."
 ---
 Every monsoon, when dengue cases rise in Pune and PCMC, we are asked the same question: can my dog or cat get dengue too?
 
 **The short answer: no.** Dengue virus infects humans (and some primates). Dogs and cats do not develop dengue fever, and they cannot pass dengue to people. A dog with dengue-like symptoms (fever, weakness, low platelets) has something else, and it needs a correct diagnosis.
+
+## Can cats get dengue?
+
+No. Cats don't get dengue either, and a cat can't pass it to anyone at home. A cat with fever, hiding and not eating during the monsoon is more likely to have a viral infection, an abscess or a flea-borne blood parasite. A quick exam and a blood test tell us which.
+
+## Dengue-like symptoms in dogs: what it usually is
+
+When a dog in Pune has these signs during dengue season, we think of tick fever first:
+
+- High fever, dull and not eating
+- Pale gums, weakness, breathing faster
+- Nosebleed, small red spots on the belly or gums, or bruising
+- Dark or red urine
+- Low platelets on a blood test
+
+That list looks almost exactly like dengue in people, which is why the question comes up so often.
 
 ## Why owners get confused
 
@@ -42,6 +58,12 @@ Dengue in people is known for **low platelets**. Dogs in Pune often get **tick f
 
 ## Frequently Asked Questions
 
+**Can mosquitoes give my dog any disease?**\
+Yes. Mosquitoes spread heartworm to dogs, even though they don't spread dengue to them. Mosquito control and heartworm prevention go together.
+
+**Can dogs get dengue fever from mosquitoes?**\
+No. The dengue virus does not cause illness in dogs, even if an infected mosquito bites them.
+
 **Can a dog's fever be a sign that someone at home has dengue?**\
 No. The two are unrelated. If both a family member and a pet are ill at the same time, think about shared exposures like stagnant water (leptospirosis) and get both checked.
 
@@ -50,3 +72,7 @@ There's no good evidence for it in dogs, and it delays the real treatment of tic
 
 **Can cats get tick fever?**\
 Cats are much less commonly affected by tick-borne disease than dogs, but they can get blood parasites spread by fleas. A cat with fever and pale gums should be tested.
+
+## Fever in your dog this season?
+
+Call **Shivraj Pet Clinic & Lab** on [077569 65169](tel:+917756965169) or [book a visit](/#book). Our in-house lab gives CBC and platelet results in about 15–20 minutes. We are on Aundh–Wakad Road, Vishal Nagar, Pimple Nilakh, close to Wakad, Pimple Saudagar and Aundh. Open from 10:30 AM, closed on Wednesdays.

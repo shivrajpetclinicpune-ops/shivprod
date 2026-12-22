@@ -1,10 +1,11 @@
 ---
-title: "Trusted Vet Clinic Serving Pimple Saudagar Pet Parents"
+title: "Pet Clinic Near Pimple Saudagar: Vet for Dogs, Cats and Exotic Pets"
+updated: "2026-12-22"
 date: "2026-07-05"
 cat: "health"
 catLabel: "💉 Vaccination"
 img: "https://images.pexels.com/photos/30074125/pexels-photo-30074125.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop"
-summary: "Trusted vet for Pimple Saudagar pet parents. In-house lab, digital X-ray, surgery & exotic animal care at Shivraj Pet Clinic & Lab, Pimple Nilakh."
+summary: "A pet clinic close to Pimple Saudagar: Shivraj Pet Clinic & Lab in Pimple Nilakh, with two vets, an in-house lab (results in 15–20 minutes), digital X-ray, surgery and care for birds, rabbits and turtles."
 read: "4"
 slug: "vet-clinic-pimple-saudagar"
 ---
@@ -17,7 +18,7 @@ slug: "vet-clinic-pimple-saudagar"
 <table>
 <tr><td>Serving</td><td>Pimple Saudagar &amp; wider Pimpri-Chinchwad since 2013</td></tr>
 <tr><td>Access</td><td>Directly connected via Aundh-Wakad Road</td></tr>
-<tr><td>Reviews</td><td>4.5★ Google &amp; JustDial · 5.0★ Practo (307+ reviews)</td></tr>
+<tr><td>Reviews</td><td>4.5★ from 345+ Google reviews</td></tr>
 <tr><td>Consultation fee</td><td>₹300 regular · ₹400 exotic pets</td></tr>
 <tr><td>Hours</td><td>Mon–Tue, Thu–Sun: 10:30 AM–1:30 PM &amp; 3:00–8:30 PM (Closed Wednesday)</td></tr>
 </table>
@@ -29,7 +30,7 @@ slug: "vet-clinic-pimple-saudagar"
 <li><strong>Same-visit lab results</strong> from our in-house pathology lab — no waiting on outside diagnostics before treatment begins</li>
 <li><strong>Digital X-ray and sonography available on site</strong> for faster, more accurate diagnosis</li>
 <li><strong>Multispecies expertise</strong> — dogs, cats, birds, rabbits, turtles, guinea pigs and hamsters, with a dedicated Exotic Animal Centre</li>
-<li><strong>4.5★ on Google and JustDial, 5.0★ on Practo</strong>, from 307+ verified reviews</li>
+<li><strong>4.5★ on Google</strong>, from 345+ reviews</li>
 </ul>
 
 <div class="post-highlight">💡 A complete range of services means Pimple Saudagar pet owners get diagnosis, treatment, and follow-up in one place — no shuttling between a clinic, a separate lab, and a diagnostic centre.</div>

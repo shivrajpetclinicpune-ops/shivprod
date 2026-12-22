@@ -34,13 +34,16 @@ const TITLES = {
   'exotic-animal-centre': 'Exotic Pet Vet in Pune | Shivraj Pet Clinic & Lab',
   'foreign-body-removal-surgery': 'Foreign Body Removal for Pets | Shivraj Pet Clinic & Lab',
   'orthopedic-surgery': 'Pet Orthopedic Surgery in Pune | Shivraj Pet Clinic & Lab',
-  'pathology-lab': 'Pet Pathology Lab in Pune | Shivraj Pet Clinic & Lab',
+  'pathology-lab': 'Pet Blood Test Lab in Pune | Shivraj Pet Clinic & Lab',
+  'bird-vet': 'Avian & Parrot Vet in Pune | Shivraj Pet Clinic & Lab',
   'preventive-medicine': 'Pet Vaccination in Pune | Shivraj Pet Clinic & Lab',
   'soft-tissue-surgery': 'Soft Tissue Surgery for Pets | Shivraj Pet Clinic & Lab',
   'sonography': 'Pet Ultrasound in Pune | Shivraj Pet Clinic & Lab',
   'vet-pharmacy': 'Vet Pharmacy in Pune | Shivraj Pet Clinic & Lab',
 };
 const DESCRIPTIONS = {
+  'pathology-lab': 'Pet blood test lab in Pimple Nilakh, Pune: CBC, liver, kidney and other tests for dogs, cats and exotic pets, with results in about 15–20 minutes during your visit.',
+  'bird-vet': 'Avian vet in Pimple Nilakh, Pune for parrots, macaws, cockatiels, budgies, lovebirds and conures: illness, egg binding, beak and nail care, in-house lab and digital X-ray.',
   'cat-spaying': 'Cat spaying at Shivraj Pet Clinic & Lab, Pimple Nilakh, Pune, near Wakad and Pimple Saudagar: same-day surgery under gas anaesthesia, 10-day suture check.',
   'preventive-medicine': 'Pet vaccination, deworming and wellness checks for dogs, cats, rabbits and exotic pets at Shivraj Pet Clinic & Lab, Pimple Nilakh, Pune.',
   sonography: 'In-clinic pet ultrasound at Shivraj Pet Clinic & Lab, Pimple Nilakh, Pune, including early pregnancy confirmation and foetal heartbeat checks for dogs and cats.',

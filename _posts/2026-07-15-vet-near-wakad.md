@@ -1,10 +1,11 @@
 ---
-title: "Looking for a Vet Near Wakad? Here's What Shivraj Pet Clinic Offers"
+title: "Pet Clinic Near Wakad, Pune: Vet for Dogs, Cats, Birds and Exotic Pets"
+updated: "2026-12-22"
 date: "2026-07-15"
 cat: "health"
 catLabel: "💉 Vaccination"
 img: "/images/gallery/clinic-storefront.jpg"
-summary: "Searching for a vet near Wakad? Shivraj Pet Clinic & Lab in Pimple Nilakh offers in-house lab, digital X-ray, surgery, and exotic animal care — minutes from Wakad."
+summary: "Looking for a pet clinic in Wakad? Shivraj Pet Clinic & Lab is just off Aundh–Wakad Road in Pimple Nilakh: two vets, an in-house lab with results in 15–20 minutes, digital X-ray, surgery and care for birds, rabbits and turtles."
 read: "4"
 slug: "vet-near-wakad"
 ---
@@ -29,7 +30,7 @@ slug: "vet-near-wakad"
 <li><strong>In-house pathology lab</strong> — CBC and biochemistry results in 15–20 minutes, so treatment starts the same visit instead of waiting a day for outside lab reports</li>
 <li><strong>Digital X-ray and in-house sonography on site</strong> — no referring you elsewhere for basic imaging</li>
 <li><strong>One of the few PCMC clinics equipped for exotic species</strong> — birds, rabbits, turtles, guinea pigs and hamsters, alongside dogs and cats</li>
-<li><strong>2,500+ pet families treated since 2013</strong>, rated 4.5★ on Google and JustDial, 5.0★ on Practo (307+ reviews)</li>
+<li><strong>2,500+ pet families treated since 2013</strong>, rated 4.5★ from 345+ Google reviews</li>
 </ul>
 
 <div class="post-highlight">💡 Everything under one roof means Wakad pet parents don't need to shuttle between a clinic, a lab, and a diagnostic centre — diagnosis and treatment happen in a single visit.</div>

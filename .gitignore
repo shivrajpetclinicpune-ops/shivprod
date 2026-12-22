@@ -30,3 +30,6 @@ REVIEW_REQUEST_TEMPLATES.md
 
 # Owner reports: local only (Git deploys serve every tracked file; .vercelignore was not applied)
 TASK_LOG.md
+
+# Client pack: local only, never deployed
+client-pack-*/

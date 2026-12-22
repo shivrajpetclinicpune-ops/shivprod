@@ -58,7 +58,7 @@ const lastmod = (pg) => { const p = posts.find((q) => `/blog/${q.slug}` === pg.p
 const imagesOf = (html) => {
   const seen = new Set();
   return [...html.matchAll(/<img class="pic__main" src="([^"]+)"[^>]*alt="([^"]*)"/g)]
-    .filter(([, src]) => !seen.has(src) && seen.add(src)).slice(0, 60)
+    .filter(([, src]) => src.startsWith("/") && !seen.has(src) && seen.add(src)).slice(0, 60)
     .map(([, src, alt]) => `<image:image><image:loc>${clinic.site}${src}</image:loc>${alt ? `<image:caption>${alt}</image:caption>` : ''}</image:image>`).join('');
 };
 // URLs that redirect elsewhere (vercel.json) must not be listed in the sitemap.

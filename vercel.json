@@ -141,6 +141,16 @@
       "source": "/admin",
       "destination": "/admin/",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/veterinary-clinic-near-wakad-checklist",
+      "destination": "/blog/vet-near-wakad",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/good-pet-clinic-pimple-saudagar-services",
+      "destination": "/blog/vet-clinic-pimple-saudagar",
+      "statusCode": 301
     }
   ],
   "headers": [

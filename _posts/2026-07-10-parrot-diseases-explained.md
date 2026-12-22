@@ -1,40 +1,92 @@
 ---
-title: "Parrot Diseases Explained: From Vitamin A Deficiency to Egg Binding"
+title: "Parrot Health Problems: 9 Common Illnesses and the Warning Signs to Watch"
 date: "2026-07-10"
+updated: "2026-12-22"
 cat: "exotic"
-catLabel: "🦜 Exotic Animals"
+read: "7"
 img: "/images/gallery/parrot-stethoscope.jpg"
-summary: "A condition-by-condition guide to the most common parrot diseases — respiratory illness, nutritional deficiency, feather plucking, liver disease, egg binding, and heavy metal toxicity — and what each one means for treatment."
-read: "6"
 slug: "parrot-diseases-explained"
+summary: "The most common parrot health problems we see in Pune: breathing trouble, an all-seed diet, feather plucking, beak and nail overgrowth, crop and gut problems, liver disease, egg binding and metal poisoning. The early signs of each, and when your bird needs a vet the same day."
 ---
-<p><em>Medically reviewed by <strong>Dr. Pritesh Vidhate</strong>, BVSc &amp; AH, MVSc (Veterinary Epidemiology &amp; Preventive Medicine).</em></p>
+**The most common parrot health problems are breathing infections, nutritional deficiency from an all-seed diet, feather plucking, overgrown beaks and nails, crop and gut trouble, liver disease, egg binding in females and metal poisoning.** Almost all of them start quietly. Parrots hide illness until they can't, so a bird that "suddenly" falls sick has usually been unwell for days.
 
-<p>Parrots don't just get “sick” in one generic way — different diseases in companion birds have distinct causes, distinct warning signs, and distinct treatment paths. If you've already read our guide on <a href="sick-bird-syndrome-pet-birds.html" class="internal-link">Sick Bird Syndrome</a> and know your parrot is hiding something, this is the next step: understanding what conditions are actually on the table, so you know what your vet is checking for and why. At Shivraj Pet Clinic &amp; Lab, exotic bird cases are worked up individually — a cockatiel with feather loss and a macaw with breathing trouble are not the same diagnostic problem, even though both are “a sick bird.”</p>
+We see budgies, cockatiels, lovebirds, conures, African greys, Alexandrines and macaws at our Exotic Animal Centre every week. Here is what actually brings them in, and what you can watch for at home.
 
-<h2>Respiratory Disease</h2>
-<p>Birds have a highly specialized respiratory system of lungs and air sacs, which means even a mild infection can escalate quickly. Watch for open-mouth breathing, tail bobbing while breathing, wheezing, nasal discharge, or a change in voice. Open-mouth breathing or an inability to perch normally is an emergency, not a wait-and-watch symptom.</p>
+## The early signs that something is wrong
 
-<h2>Nutritional Deficiencies</h2>
-<p>An all-seed diet is one of the most common root causes of chronic illness in pet parrots. Sunflower seeds, millet, and peanuts are palatable but nutritionally incomplete — particularly for Vitamin A. Deficiency shows up as poor feather quality, higher infection susceptibility, and changes around the beak and skin. The fix isn't a supplement alone; it's a species-appropriate, formulated diet with fresh vegetables.</p>
+Before you read the list of illnesses, learn these. They matter more than any diagnosis:
 
-<h2>Feather Plucking</h2>
-<p>Plucking is frustrating for owners because it looks purely behavioral — but it isn't always. Stress, boredom, and hormonal changes can cause it, but so can skin irritation, parasites, pain, and underlying disease. Treating it as “just a habit” without a veterinary workup risks missing a medical cause entirely.</p>
+- **Fluffed up for most of the day**, sitting low on the perch or on the cage floor
+- **Tail bobbing** with each breath, or breathing with the beak open
+- **Eating less**, or pretending to eat (cracking seed without swallowing)
+- **Droppings that change**: watery, green, black, undigested seed, or blood
+- **Quieter than usual**, not whistling or talking
+- **Weight loss** you can feel as a sharp keel (breastbone)
 
-<h2>Digestive and Liver Problems</h2>
-<p>Reduced appetite, regurgitation, and changes in droppings are early digestive warning signs. Liver disease is a step further and more dangerous because it often produces very few visible symptoms until it's advanced — birds on high-fat, high-seed diets are at higher risk. Diagnostic testing, not observation alone, is what catches this early.</p>
+If you see open-mouth breathing, a bird on the floor of the cage, or blood in the droppings, don't wait. That is a same-day visit.
 
-<div class="post-highlight">💡 Egg binding is a female-only emergency — a hen unable to pass an egg. Signs include straining, sitting at the bottom of the cage, swollen abdomen, and weakness. Small birds like budgies and cockatiels can deteriorate within hours. It does not resolve on its own and needs same-day veterinary attention.</div>
+## 1. Breathing (respiratory) problems
 
-<h2>Heavy Metal Toxicity</h2>
-<p>Curious birds chew on what's around them — old paint, metal toys, batteries, jewelry. Lead and zinc toxicity can cause weakness, digestive upset, seizures, and neurological signs. Diagnosis usually needs X-rays and lab testing, since the symptoms alone overlap with several other conditions.</p>
+Birds breathe through lungs *and* air sacs that run through the body, so a mild infection can spread fast. Signs: clicking or wheezing, sneezing, a wet nostril, swelling around the eye, a change in voice, tail bobbing. Causes range from bacteria and fungus (*Aspergillus*) to smoke, incense and non-stick cookware fumes in the kitchen. Read more in our guide on [parrot breathing heavily](/blog/parrot-breathing-heavily).
 
-<h2>Frequently Asked Questions</h2>
-<p><strong>Can one parrot show signs of more than one condition at once?</strong><br>Yes, and it's common — a bird on a poor diet is more prone to infection, feather problems, and liver strain simultaneously. That's why a full workup, not a single symptom check, matters.</p>
-<p><strong>Is feather plucking ever purely behavioral?</strong><br>It can be, but only after medical causes — skin disease, parasites, pain, nutritional deficiency — have been ruled out first.</p>
-<p><strong>How is egg binding treated?</strong><br>Treatment depends on the bird's condition and may include supportive care, calcium therapy, or manual assistance under veterinary supervision. Never attempt to manipulate an egg-bound bird at home.</p>
-<p><strong>Can heavy metal toxicity be prevented?</strong><br>Largely yes — keep painted or metal objects, batteries, and jewelry out of reach, and supervise out-of-cage time.</p>
+## 2. Nutritional deficiency (the all-seed diet)
 
-<div class="post-warning">⚠️ If you notice these signs in your pet, don't wait it out at home.</div>
+This is the root of more parrot illness than anything else we see. Sunflower seed, millet and peanuts taste good to the bird but are low in vitamin A and calcium and high in fat. Over months it shows up as dull or stress-barred feathers, white spots in the mouth, repeated infections, and in females, egg problems. The fix is a slow switch to pellets with fresh vegetables, not a vitamin bottle on its own. Our [diet guide for budgies, cockatiels and parrots](/blog/diet-guide-budgies-cockatiels-parrots) explains how to do the switch without the bird refusing food.
 
-<p>Call <strong>Shivraj Pet Clinic &amp; Lab</strong> at <a href="tel:+917756965169">077569 65169</a> or <a href="../index.html#book" class="internal-link">book an appointment online</a> — we serve pet parents across Pimple Nilakh, Wakad, Pimple Saudagar, and Vishal Nagar, with same-visit lab results and full diagnostic support under one roof.</p>
+## 3. Feather plucking and feather loss
+
+Plucking looks like a bad habit, and sometimes it is stress or boredom. But skin infection, mites, pain, liver disease and poor diet cause it too. We rule out the medical causes first, because treating a sick bird with "more toys" lets the real problem grow. More in [parrot losing feathers](/blog/parrot-losing-feathers).
+
+## 4. Overgrown beak and nails
+
+A beak that grows long, crossed or flaky is often a sign, not just a grooming issue. Liver disease, nutrition and old injuries all change how a beak grows. We trim safely in the clinic and look for the cause. See [parrot beak and nail problems](/blog/parrot-beak-nail-problems).
+
+## 5. Crop and gut problems
+
+Regurgitating, a swollen or sour-smelling crop, undigested seed in droppings and diarrhoea all point to the digestive tract. Yeast, bacteria and swallowed objects are common causes. (A bird that regurgitates to a mirror or a favourite person is usually showing affection, not illness. Our article on [parrot vomiting vs regurgitating](/blog/parrot-vomiting-regurgitating) explains the difference.)
+
+## 6. Liver disease
+
+Fatty liver is common in birds on seed-heavy diets, especially budgies, cockatiels and Amazons. It stays hidden for a long time. Late signs are an overgrown beak, green or yellow droppings, a swollen belly and breathing effort. Blood tests and X-rays find it much earlier than watching from outside the cage.
+
+## 7. Egg binding (females only)
+
+A hen that strains, sits fluffed on the floor, wags her tail or has a swollen vent may have an egg stuck. Small birds like budgies and cockatiels can go downhill within hours. This needs a vet the same day. Please don't try to press the egg out at home.
+
+## 8. Metal poisoning (lead and zinc)
+
+Parrots chew everything: old paint, keys, cheap jewellery, cage wire, batteries. Lead and zinc poisoning causes weakness, vomiting, green or bloody droppings and even seizures. An X-ray can show metal pieces in the gut, and we can see this on our in-house digital X-ray the same visit.
+
+## 9. Macaw and large parrot problems
+
+Macaws, African greys and other big parrots live for decades, so slow problems matter more. The ones we watch for most are feather-destructive behaviour, weight gain and fatty liver, calcium deficiency in greys, and overgrown beaks. A yearly check-up with weight records is the simplest way to catch these early. See [how often a parrot needs a vet check-up](/blog/parrot-avian-vet-checkup-frequency).
+
+## What happens at an avian check-up in our clinic
+
+1. Weight on a gram scale and a full physical exam, done gently to keep stress low
+2. A look at droppings, beak, nails, feathers, eyes and nostrils
+3. If needed: blood tests in our own lab, a droppings test, and digital X-ray, often with results the same visit
+4. A clear plan for diet and home care you can actually follow
+
+Please bring your bird in its own cage or a small carrier, with a cloth over it, and a photo of the cage set-up and food. Our guide on [how to transport a parrot to the vet](/blog/transport-parrot-avian-vet) has more tips.
+
+## Frequently Asked Questions
+
+**What is the most common health problem in pet parrots?**\
+In our experience, problems caused by an all-seed diet. Poor nutrition weakens the immune system, so it often sits behind infections, feather trouble and liver disease.
+
+**How do I know if my parrot is sick?**\
+Watch for fluffed feathers for most of the day, tail bobbing, eating less, changed droppings and a quieter bird. Birds hide illness, so any of these is worth a check.
+
+**Can a parrot have more than one problem at once?**\
+Yes, and it's common. A bird on a seed diet can have a deficiency, an infection and liver strain at the same time, which is why we examine the whole bird.
+
+**Is feather plucking always behavioural?**\
+No. Skin disease, parasites, pain and poor diet need to be ruled out before calling it a habit.
+
+**Where can I find an avian vet in Pune?**\
+Shivraj Pet Clinic & Lab in Pimple Nilakh treats parrots, macaws, cockatiels, budgies, lovebirds and other birds, with an in-house lab and digital X-ray. We are close to Wakad, Pimple Saudagar, Vishal Nagar and Aundh.
+
+## Bring your bird in
+
+If your parrot shows any of the warning signs above, call **Shivraj Pet Clinic & Lab** on [077569 65169](tel:+917756965169) or [book a visit](/#book). We are on Aundh–Wakad Road, Vishal Nagar, Pimple Nilakh, open from 10:30 AM and closed on Wednesdays.
