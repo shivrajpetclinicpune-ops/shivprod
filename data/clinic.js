@@ -41,7 +41,7 @@ const clinic = {
   },
   areas: ['Pimple Nilakh', 'Vishal Nagar', 'Wakad', 'Pimple Saudagar', 'Baner', 'Aundh'],
   socials: {
-    instagram: 'https://www.instagram.com/shivraj_petclinic_pune/',
+    instagram: 'https://www.instagram.com/shivrajpetclinic/',
     facebook: 'https://www.facebook.com/people/Shivraj-Pet-Clinic-Exotic-Animal-Centre/61559604395021/',
     practo: 'https://www.practo.com/pune/clinic/shivraj-pet-clinic-and-lab-pimple-nilakh',
   },

@@ -22,7 +22,7 @@ Rule: conflicts are **documented, not silently reconciled**. The "Site decision"
 | Lab turnaround | CBC & biochemistry "ready in 15–20 minutes"; histopathology sent to external labs | pathology-lab.html |
 | Exotic anaesthesia | Gaseous (inhalation) anaesthesia | exotic-animal-centre.html |
 | Booking | WhatsApp request — **not** an instant confirmation | index.html JS |
-| Instagram | `https://www.instagram.com/shivraj_petclinic_pune/` | Older site copy + live web search (see conflict C9) |
+| Instagram | `https://www.instagram.com/shivrajpetclinic/` | Owner confirmed 22 Dec 2026 (C9) |
 | Facebook | `https://www.facebook.com/people/Shivraj-Pet-Clinic-Exotic-Animal-Centre/61559604395021/` | Site |
 | Practo | `https://www.practo.com/pune/clinic/shivraj-pet-clinic-and-lab-pimple-nilakh` | Site; fetched 2026-09-25 |
 | Areas served | Pimple Nilakh, Vishal Nagar, Wakad, Pimple Saudagar, Baner, Aundh (PCMC/Pune) | JSON-LD areaServed, FAQ schema, reel README |
@@ -40,7 +40,7 @@ Rule: conflicts are **documented, not silently reconciled**. The "Site decision"
 | C6 | Sonography scope | Sonography page is pregnancy-focused; other pages claim general diagnostic ultrasound; Dr. Pritesh's CE includes thoracic/abdominal ultrasonography | Say "Sonography (ultrasound)" and keep the page's own scope. No new capability claims. **Owner to confirm** whether abdominal diagnostics are offered. |
 | C7 | Deworming schedule | Two schedules on the preventive page | Both kept verbatim on the service page; flagged. |
 | C8 | Ratings | Site: "4.5★ Google / 4.5 Justdial / 5.0 Practo / 307+ reviews", JSON-LD aggregateRating 4.5/307. Verified: Practo 5.0 (20 stories); Justdial 4.5/307 from a **search snippet only**; Google rating **not verifiable** | **No star numbers shown.** "Read reviews" links go to Practo, Justdial and Google Maps. `aggregateRating` is removed from the schema (mixed-platform aggregate = policy risk). |
-| C9 | Instagram handle | `@shivrajpetclinic` (JSON-LD, reel README) vs `@shivraj_petclinic_pune` (older site copy, live profile found) | Use `shivraj_petclinic_pune`. **Owner to confirm.** |
+| C9 | Instagram handle | `@shivrajpetclinic` (JSON-LD, reel README) vs `@shivraj_petclinic_pune` (older site copy, live profile found) | Resolved 22 Dec 2026: `shivrajpetclinic` is the official account. |
 | C10 | Website domain | Reel README says `www.shivrajpetclinic.com`; live site is `www.shivrajpetclinicpune.com` | Use `shivrajpetclinicpune.com`. |
 | C11 | Testimonials | 2 quotes on current home page (Sneha R., Kavita S.) with no platform or date | Shown as "Words from pet parents", attributed as on the current site. **Owner to confirm they are genuine**; otherwise remove. |
 | C12 | "2,500+ pet families", "8+ species" | Current-site claims, unsourced | "8+ species" is kept (the verified species list covers 8 groups). "2,500+" is **not shown** until the owner confirms. |
