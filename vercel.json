@@ -28,6 +28,16 @@
       "statusCode": 302
     },
     {
+      "source": "/release/:path*",
+      "destination": "/not-found",
+      "statusCode": 302
+    },
+    {
+      "source": "/tests/:path*",
+      "destination": "/not-found",
+      "statusCode": 302
+    },
+    {
       "source": "/_original/:path*",
       "destination": "/not-found",
       "statusCode": 302

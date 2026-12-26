@@ -2,11 +2,14 @@
   "name": "shivraj-pet-clinic-rebuild",
   "version": "2.0.0",
   "private": true,
-  "description": "Shivraj Pet Clinic & Lab — rebuilt static site (Pune/PCMC)",
+  "description": "Shivraj Pet Clinic & Lab \u2014 rebuilt static site (Pune/PCMC)",
   "scripts": {
     "images": "node scripts/optimize-images.js",
     "build": "node build.js",
-    "serve": "http-server . -p 4321 -c-1 -e html --silent"
+    "serve": "http-server . -p 4321 -c-1 -e html --silent",
+    "build:extensions": "node scripts/build-extensions.js",
+    "build:tools-preview": "node -e \"process.env.PET_TOOLS_PREVIEW='1';require('./build.js')\"",
+    "test:tools": "node --test tests/pet-tools/core.test.js tests/pet-tools/release.test.js"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

@@ -38,6 +38,15 @@ write(require('./src/pages/faqs')());
 write(require('./src/pages/contact')());
 write(require('./src/pages/notfound')());
 
+// ── Free pet tools (/tools …): built only for a preview (PET_TOOLS_PREVIEW=1) or once the clinic's vet has approved
+// the content. Otherwise the generated pages are removed, so an unrelated deploy can never publish unreviewed advice.
+const tools = require('./src/pages/tools');
+const TOOLS_ON = tools.APPROVED || process.env.PET_TOOLS_PREVIEW === '1';
+fs.rmSync(path.join(ROOT, 'tools'), { recursive: true, force: true });
+fs.rmSync(path.join(ROOT, 'tools.html'), { force: true });
+if (TOOLS_ON) tools.pages().forEach(write);
+console.log(`Pet tools: ${TOOLS_ON ? (tools.APPROVED ? 'approved, built and indexable' : 'PREVIEW build (noindex, draft banner)') : 'not built (awaiting veterinary approval)'}`);
+
 // ── Blog posts (remove orphans first so deleted CMS posts don't linger)
 const BLOG_DIR = path.join(ROOT, 'blog');
 fs.mkdirSync(BLOG_DIR, { recursive: true });

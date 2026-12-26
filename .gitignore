@@ -33,3 +33,6 @@ TASK_LOG.md
 
 # Client pack: local only, never deployed
 client-pack-*/
+
+# Pet tools: built extension packages (rebuild with npm run build:extensions)
+release/

@@ -1,6 +1,8 @@
 const clinic = require('../data/clinic');
 const { services } = require('../data/services');
 const { icon } = require('./icons');
+// Footer link to the free pet tools appears only once the vet has approved them (same gate as build.js).
+const TOOLS_LIVE = require('../assets/js/pettools/content.js').REVIEW.status === 'approved';
 const { esc, statusPill, absImg, catImg, contactPair, addressBlock, mapEmbed } = require('./components');
 
 const SITE = clinic.site;
@@ -138,6 +140,7 @@ function footer(path) {
         <li><a href="/gallery">Gallery</a></li>
         <li><a href="/blog/">Pet health blog</a></li>
         <li><a href="/pet-care-faqs">Pet care FAQs</a></li>
+        ${TOOLS_LIVE ? '<li><a href="/tools">Free pet care tools</a></li>' : ''}
         <li><a href="/contact">Visit &amp; book</a></li>
         <li><a href="mailto:${clinic.email}">${clinic.email}</a></li>
       </ul>
@@ -166,7 +169,7 @@ function footer(path) {
 </nav>`;
 }
 
-function layout({ preload, title, description, path = '/', image, imageAlt, schema = [], body, scripts = [], bodyClass = '', noindex = false, ogType = 'website', dataCat = '' }) {
+function layout({ preload, title, description, path = '/', image, imageAlt, schema = [], body, scripts = [], styles = [], bodyClass = '', noindex = false, ogType = 'website', dataCat = '' }) {
   const bodyAttrs = dataCat ? ` data-cat="${dataCat}"` : '';
   const canonical = url(path);
   const ogImage = image || `${SITE}/images/og-default.jpg`;
@@ -202,7 +205,7 @@ function layout({ preload, title, description, path = '/', image, imageAlt, sche
 <link rel="preload" href="/assets/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
 ${preload ? `<link rel="preload" as="image" type="image/avif" href="${preload.href}" imagesrcset="${preload.srcset}" imagesizes="${preload.sizes}" fetchpriority="high">
 ` : ''}<link rel="stylesheet" href="/assets/css/main.css?v=${ASSET_V}">
-<script>(function(d,s){d.classList.replace('no-js','js');try{if(sessionStorage.getItem('sh-pt')){d.classList.add('pt-enter');sessionStorage.removeItem('sh-pt')}}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-motion');window.__mt=setTimeout(function(){d.classList.add('reveal-all')},3500)}})(document.documentElement)</script>
+${styles.map((c) => `<link rel="stylesheet" href="/assets/css/${c}.css?v=${ASSET_V}">\n`).join('')}<script>(function(d,s){d.classList.replace('no-js','js');try{if(sessionStorage.getItem('sh-pt')){d.classList.add('pt-enter');sessionStorage.removeItem('sh-pt')}}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-motion');window.__mt=setTimeout(function(){d.classList.add('reveal-all')},3500)}})(document.documentElement)</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=${clinic.ga4}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${clinic.ga4}');</script>
 ${ld}
