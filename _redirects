@@ -23,3 +23,20 @@
 /blog                      /blog/                          301
 /blog/veterinary-clinic-near-wakad-checklist  /blog/vet-near-wakad  301
 /blog/good-pet-clinic-pimple-saudagar-services  /blog/vet-clinic-pimple-saudagar  301
+
+# Internal files: never served (Cloudflare Pages applies these before static files)
+/docs/*                    /not-found                     302
+/data/*                    /not-found                     302
+/src/*                     /not-found                     302
+/scripts/*                 /not-found                     302
+/_posts/*                  /not-found                     302
+/release/*                 /not-found                     302
+/tests/*                   /not-found                     302
+/_original/*               /not-found                     302
+/build.js                  /not-found                     302
+/package.json              /not-found                     302
+/package-lock.json         /not-found                     302
+/vercel.json               /not-found                     302
+/_headers                  /not-found                     302
+/.gitignore                /not-found                     302
+/.vercelignore             /not-found                     302
